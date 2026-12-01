@@ -1,0 +1,20 @@
+  run git:(bleeding-jumbo) echo "629cf0d815ccb448a2c7a4d3d9cc3989" > hash.txt
+
+➜  run git:(bleeding-jumbo) ✗ ./john --format=raw-md5 hash.txt
+
+Using default input encoding: UTF-8
+Loaded 1 password hash (Raw-MD5 [MD5 256/256 AVX2 8x3])
+Warning: no OpenMP support for this hash type, consider --fork=20
+Note: Passwords longer than 18 [worst case UTF-8] to 55 [ASCII] rejected
+Proceeding with single, rules:Single
+Press 'q' or Ctrl-C to abort, 'h' for help, almost any other key for status
+Almost done: Processing the remaining buffered candidate passwords, if any.
+Proceeding with wordlist:./password.lst
+Enabling duplicate candidate password suppressor using 256 MiB
+palito           (?)  
+
+
+
+
+Answer:
+palito

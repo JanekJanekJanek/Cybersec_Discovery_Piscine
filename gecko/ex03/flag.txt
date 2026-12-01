@@ -1,0 +1,20 @@
+echo "629cf0d815ccb448a2c7a4d3d9cc3989" > hash.txt
+
+cat << 'EOF' > wordlist.lst
+liam
+42
+barcelona
+up2u
+1978
+lion
+spain
+hacking
+EOF
+
+./john --format=raw-sha1 --prince=wordlist.lst hash.txt
+
+Answer:
+liamup2u
+
+check:
+printf "liamup2u" | sha1sum
